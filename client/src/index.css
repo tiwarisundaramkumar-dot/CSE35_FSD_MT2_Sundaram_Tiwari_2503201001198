@@ -201,6 +201,12 @@ code {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
 }
 
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .search-clear {
   position: absolute;
   right: 8px;

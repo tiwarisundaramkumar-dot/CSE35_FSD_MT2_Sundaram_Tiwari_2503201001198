@@ -142,3 +142,19 @@ npm run preview
 - Slide-over cart drawer with quantity stepper, stock validation, remove item, and clear cart
 - Real-time order summary (subtotal, product savings, 10% tax, free shipping progress bar over $100)
 - Server-side price integrity (client sends only `productId` and `quantity`)
+
+---
+
+## Screenshots
+
+### 1. Home & Product Catalog (`GET /products`)
+![Home Catalog](./screenshots/01-home-catalog.png)
+
+### 2. Live Search Results (`GET /products/search?q=phone`)
+![Search Results](./screenshots/02-search-results.png)
+
+### 3. Product Detail Quick View Modal (`GET /products/:id`)
+![Product Detail Modal](./screenshots/03-product-modal.png)
+
+### 4. Slide-Over Cart Drawer & Summary (`GET /cart`, `GET /cart/summary`)
+![Cart Drawer](./screenshots/04-cart-drawer.png)
